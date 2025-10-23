@@ -1,0 +1,25 @@
+# Firebase
+.firebase/
+firebase.json
+.firebaserc
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Node modules
+node_modules/
+
+# Build directories
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
